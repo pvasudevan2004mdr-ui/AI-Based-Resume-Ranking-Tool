@@ -1,0 +1,68 @@
+Senior Software Engineer - Python & AI
+
+Company: TechCorp Solutions
+Location: Remote/Hybrid
+
+About the Role:
+We are seeking an experienced Senior Software Engineer to join our growing AI and Data Engineering team. You will be responsible for developing scalable Python applications, implementing machine learning algorithms, and building robust backend systems that process large volumes of data.
+
+Key Responsibilities:
+- Design and develop Python-based microservices and APIs
+- Implement machine learning and NLP solutions
+- Work with large datasets and optimize data processing pipelines
+- Design and optimize database schemas
+- Develop and maintain Docker containers and Kubernetes deployments
+- Build REST APIs and GraphQL interfaces
+- Implement CI/CD pipelines
+- Mentor junior engineers and conduct code reviews
+- Collaborate with cross-functional teams
+
+Required Skills:
+- 5+ years of professional Python development experience
+- Strong understanding of object-oriented and functional programming
+- Experience with machine learning libraries (scikit-learn, TensorFlow, PyTorch)
+- Natural Language Processing (NLP) experience
+- Database design and optimization (SQL and NoSQL)
+- REST API development and integration
+- Git version control
+- Linux/Unix system administration basics
+
+Preferred Skills:
+- Cloud platform experience (AWS, Azure, GCP)
+- Docker and Kubernetes
+- Apache Spark or similar big data frameworks
+- Django, FastAPI, or Flask web frameworks
+- AWS services (S3, EC2, Lambda, RDS)
+- Agile/Scrum methodologies
+- Data visualization tools (Tableau, Power BI)
+- Message queues (RabbitMQ, Kafka)
+- Microservices architecture
+
+Education:
+- Bachelor's degree in Computer Science, Engineering, or related field
+- Master's degree in Computer Science, AI, or related field (preferred)
+- Certifications in cloud platforms (AWS, Azure, GCP) (preferred)
+
+Technical Requirements:
+- Experience with Python 3.6+
+- Proficiency with modern development tools and IDEs
+- Understanding of software design patterns
+- Knowledge of security best practices
+- Experience with relational and non-relational databases
+
+Soft Skills:
+- Strong problem-solving abilities
+- Excellent communication and collaboration skills
+- Self-motivated and able to work independently
+- Ability to learn new technologies quickly
+- Experience managing technical projects
+
+Compensation & Benefits:
+- Competitive salary package
+- Health insurance
+- Professional development budget
+- Remote work flexibility
+- Performance bonuses
+
+Application Instructions:
+Submit your resume, portfolio, and any relevant projects. GitHub profile links are encouraged.
