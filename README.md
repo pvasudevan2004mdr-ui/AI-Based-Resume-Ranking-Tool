@@ -254,9 +254,6 @@ Key settings in `.env`:
 - Resume deduplication
 - Salary prediction
 
-## License
-
-MIT License - See LICENSE file for details
 
 ## Support
 
